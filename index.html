@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Poornata Tic Tac Trivia</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="home-screen" class="screen">
+    <img src="assets/logo.png" alt="Poornata Logo" class="logo" />
+    <h1>Poornata Tic Tac Trivia</h1>
+    <input type="text" id="player-name" placeholder="Enter your name" />
+    <button id="start-game">Start Game</button>
+</div>
+
+<div id="game-screen" class="screen hidden">
+    <div id="timer">00:00:000</div>
+    <div id="board" class="board"></div>
+</div>
+
+<div id="result-screen" class="screen hidden">
+    <h2 id="result-message"></h2>
+    <p id="trivia"></p>
+    <p id="best-time"></p>
+    <button id="play-again">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
